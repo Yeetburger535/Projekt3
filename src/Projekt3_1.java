@@ -1,4 +1,4 @@
-
+//M. Stencel 4AZI
 class Przepelnienie extends Exception {
     public Przepelnienie() {
         super();
